@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Docker
+docker-compose.override.yml
+
+# Data
+*.csv
+*.parquet
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
