@@ -126,3 +126,4 @@ ORDER BY c.last_name, o.order_date;
 -- The first order (rn=1) is flagged as is_first_order.
 -- COUNT(*) OVER (PARTITION BY customer_id) gives the total without GROUP BY.
 -- This pattern is essential for cohort analysis and first-purchase attribution.
+
