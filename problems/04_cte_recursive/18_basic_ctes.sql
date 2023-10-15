@@ -149,3 +149,4 @@ ORDER BY gross_profit DESC;
 -- 3. Combine and compute margins
 -- The final SELECT adds ranking within categories.
 -- In production, this might be a materialized view that refreshes hourly.
+
