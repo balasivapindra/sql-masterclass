@@ -130,3 +130,4 @@ ORDER BY category, month_num;
 -- FILTER (WHERE year = XXXX) pivots years into columns.
 -- YoY growth shows which categories are growing or declining.
 -- This type of report is standard in finance and business reviews.
+
