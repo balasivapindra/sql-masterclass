@@ -136,3 +136,4 @@ WHERE c.state = 'TX';
 --   3. Aggregate before joining (reduces join cardinality)
 --   4. Always verify with EXPLAIN ANALYZE -- sometimes the optimizer
 --      is smarter than you think!
+
