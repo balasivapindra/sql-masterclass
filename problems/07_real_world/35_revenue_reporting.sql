@@ -102,3 +102,4 @@ ORDER BY customer_rank;
 -- Part 2 shows the Pareto principle: typically 20% of customers drive 80% of revenue.
 -- cumulative_pct tells you exactly where the 80% cutoff falls.
 -- These are the two most important reports for any e-commerce business.
+
