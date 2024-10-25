@@ -123,3 +123,4 @@ ORDER BY total_flags DESC, total_amount DESC;
 -- In production, this would be a real-time query running against each new order,
 -- with results feeding into a fraud review queue.
 -- Machine learning models (Python) would complement these rule-based checks.
+
