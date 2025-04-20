@@ -283,3 +283,4 @@ ORDER BY day;
 -- 6. For consecutive problems, always think "gaps and islands"
 -- 7. For "find all" problems, always think "relational division"
 -- 8. Practice explaining your query step by step as you write it
+
