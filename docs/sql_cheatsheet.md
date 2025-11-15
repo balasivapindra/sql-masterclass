@@ -224,3 +224,4 @@ LEAST(a, b, c)                  -- min of values
 8. **Use LIMIT** with ORDER BY for top-N queries
 9. **Consider materialized views** for expensive, frequently-run queries
 10. **Batch operations** instead of row-by-row processing
+
